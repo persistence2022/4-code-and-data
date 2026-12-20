@@ -1,0 +1,11 @@
+Set,Requirement,Assignments,Geometries,ChangedMinima
+paired,Nominal,152,42,0
+paired,Central,59,23,2
+paired,Five,13,13,0
+paired,Rotation,104,29,1
+paired,Both,10,10,0
+expanded,Nominal,163,42,0
+expanded,Central,66,23,3
+expanded,Five,15,13,0
+expanded,Rotation,111,29,2
+expanded,Both,12,10,0

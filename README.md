@@ -10,13 +10,19 @@ The MATLAB entry point run_study.m covers the field experiments, structural anal
 
 1. [Bounded rotations](angular/README.md) reproduce the sector tests, field classifications and onset brackets in Table S19.
 2. [Reassessment](reassessment/README.txt) evaluates 1,728 constraint intervals for 192 fixed returns.
-3. [Load phase](phase_validation/README.md) solves the frame at five force–moment angles for Tables 4 and 6 and Section S9.2. The first analysis compares 48 pairs of search returns. The second compares the same phase requirements across all 152 nominally feasible section assignments and selects minimum masses.
+3. [Load phase](phase_validation/README.md) solves the frame at five force–moment angles for Table 4, the paired set in Table 6 and Section S9.2. The first analysis compares 48 pairs of search returns. The second compares the same phase requirements across all 152 nominally feasible section assignments and selects minimum masses.
 4. [Search policies](comparison/README.txt) reproduce Tables 5 and S20. Each trial counts requests for structural decisions.
 5. [Fatigue sensitivity](fatigue/README.txt) reproduces Table S21 at the original controlling members.
+6. [Candidate sets](extended_choices/README.md) compare all four searches, add the sections from acceptable a01 designs and enumerate 374 assignments for Table S22.
+7. [Phase diagnostics](phase_diagnostics/README.md) reconstruct the critical force and moment contributions and compare the 24 phase orders in Section S9.2. The [additional phase analysis](phase_diagnostics/extension/README.md) covers 11 further designs.
+8. [Rotation and selection](extended_rotation/README.md) calculate the 11 additional all-member limits and combine the rotation and phase results for both sets in Table 6.
+9. [Analytical screening](screening_benchmark/README.txt) measures the time to bracket the all-member limit in 42 nominal minima with and without the bound in Eqs. (21) and (S30). See Table S23.
+
+The 340 paired assignments use sections returned by a10 and a11. The expanded set adds 34 distinct assignments. Among these 374 assignments, 163 meet the nine nominal requirements. The paired Mask and the expanded Choice are separate identifiers. For the merged results always retain the source, case number and assignment index.
 
 ## Getting started
 
-The numerical study uses MATLAB R2024b (24.2.0.2712019), including its standard JVM, and Python 3.12.14 with NumPy 2.3.5. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
+The calculations use MATLAB R2024b (24.2.0.2712019) with its standard JVM and Python 3.12 with NumPy 2.3.5. The primary analyses used Python 3.12.14. The additional selection and timing calculations used Python 3.12.16. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
 
 In a terminal in Data and Code, using the Python installation selected for the study, run
 
@@ -43,7 +49,7 @@ The default CPUAffinityMask of 0 preserves the process affinity. On Windows a po
 Analyses
 --------
 
-Each name below is a value of options.Mode. The complete study uses all twelve modes. The evaluation subset consists of 48 of the 60 geometries. The other 12 support method development. A search on all 60 uses options.CaseIndices = 1:60. Reset options.CaseIndices = [] before the other complete analyses. The default list of search arms is {'a00','a01','a10','a11'}.
+Each name below is a value of options.Mode. The MATLAB entry point covers twelve modes. The independent analyses above have separate entry points. The evaluation subset consists of 48 of the 60 geometries. The other 12 support method development. A search on all 60 uses options.CaseIndices = 1:60. Reset options.CaseIndices = [] before the other complete analyses. The default list of search arms is {'a00','a01','a10','a11'}.
 
 
 - **numeric (default)**  Test polynomial identities, interval bounds, analytic examples, the optimized kernels and scaled ray exits. Compare the factorial response with an independent calculation. Recompute the four directional inequalities, 192 role-specific masses and 20 baseline plus 32 restoration states. See project/results and design in the output directory.
