@@ -1,0 +1,5 @@
+Intervals,Cover,Peak,Left,Right,At1,At2,At3
+amplitude_windows,inner,205,1541/2048,25462241/33554432,190,84,69
+amplitude_windows,outer,205,3081/4096,12735015/16777216,190,84,69
+robust_windows,inner,205,1541/2048,1591029/2097152,190,84,69
+robust_windows,outer,205,3081/4096,397879/524288,190,84,69

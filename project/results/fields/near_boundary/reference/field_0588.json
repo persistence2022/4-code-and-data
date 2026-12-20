@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 588,
+  "ID": "CB_X1_E3_Eta078_Db32000_N06_E32_LC16",
+  "CaseName": "CB_X1_E3_Eta078_Db32000_N06",
+  "Lower": 0.24494883621963795,
+  "Upper": 0.2449496775021285,
+  "Gap": 8.412824905601468e-07,
+  "Threshold": 0.2449741724698787,
+  "Seconds": 0.0979479,
+  "Leaves": 38,
+  "PointEvaluations": 408,
+  "Witness": [
+    null,
+    0.4061279296875,
+    -1
+  ]
+}

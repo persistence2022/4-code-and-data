@@ -1,0 +1,14 @@
+Screen,Assignments,Geometries,ChangedMinima
+nominal,152,42,0
+60,129,28,0
+75,136,34,0
+90,152,42,0
+105,63,27,2
+120,15,15,0
+central_three,59,23,2
+five_phases,13,13,0
+all_rotations,104,29,1
+both_tests,10,10,0
+rotations_only,94,19,1
+phases_only,3,3,0
+neither,45,14,3

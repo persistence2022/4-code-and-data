@@ -1,0 +1,10 @@
+a00,a01,a10,a11,Constraint
+3,2,3,2,Strength
+46,27,4,4,Stability
+0,0,0,0,Slenderness
+0,0,0,0,DoverT
+0,0,0,0,TransitionDrift
+6,6,6,6,S1Fatigue
+0,0,0,0,RatedFrequency
+3,2,3,2,ElasticCombinedBeamGuard
+45,4,14,4,MemberEndStabilityEnvelope

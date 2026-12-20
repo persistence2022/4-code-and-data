@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 1288,
+  "ID": "CB_V_E4_Eta088_Db34000_N07_E57_LC16",
+  "CaseName": "CB_V_E4_Eta088_Db34000_N07",
+  "Lower": 0.38725566739749656,
+  "Upper": 0.38725654541257215,
+  "Gap": 8.780150755893779e-07,
+  "Threshold": 0.3872952710671134,
+  "Seconds": 0.0610513,
+  "Leaves": 25,
+  "PointEvaluations": 252,
+  "Witness": [
+    null,
+    0.3671875,
+    1
+  ]
+}

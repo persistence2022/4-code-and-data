@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 253,
+  "ID": "CB_X2_E4_Eta044_Db20000_N03_E17_LC1",
+  "CaseName": "CB_X2_E4_Eta044_Db20000_N03",
+  "Lower": 0.6571396597237132,
+  "Upper": 0.657140654027146,
+  "Gap": 9.94303432810817e-07,
+  "Threshold": 0.6572063680925487,
+  "Seconds": 0.1221037,
+  "Leaves": 45,
+  "PointEvaluations": 492,
+  "Witness": [
+    null,
+    -0.00396728515625,
+    1
+  ]
+}

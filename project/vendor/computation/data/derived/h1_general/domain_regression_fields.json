@@ -1,0 +1,4395 @@
+[
+  {
+    "Population": "constructed_304",
+    "Index": 1,
+    "Field": {
+      "ID": "A001",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.07500000000000001,
+          0.07500000000000001,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0125,
+          0.0125,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.15000000000000002,
+        "m0": 0.1,
+        "m1": 0.025,
+        "c": 0.0,
+        "CurvatureDose": 0.0,
+        "ExactBoundaryDecimal": "0.08751087090581580546544975524677645238139335634757213129259485006372718079270140297011210626259381082",
+        "BoundaryPositionDecimal": "0.5428296043410910287174076720904577201390239855095095861088753459281393413659644429667412398923362491",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.08751087090581580546544975524677645238139335634757213129259485006372718079270140297011210626259381082",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 14,
+    "Field": {
+      "ID": "A014",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.07500000000000001,
+          0.07500000000000001,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0842877577835807,
+          0.0842877577835807,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.15000000000000002,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.1685755155671614,
+        "CurvatureDose": 3.0,
+        "ExactBoundaryDecimal": "0.05619183852238713478117726247250516001387809405887456694938116618477787267373878222996719546616524385",
+        "BoundaryPositionDecimal": "0.6728371868633911431831674327622727819255483096091238739733682180058784290358091220839145224759893408",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.1123836770447742754985178704130305532713296543542113705506188338152221273262612177700328045338347562",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 27,
+    "Field": {
+      "ID": "A027",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.07500000000000001,
+          0.07500000000000001,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.15000000000000002,
+          0.15000000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0863854175204138,
+          0.0863854175204138,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.15000000000000002,
+        "m0": 0.4,
+        "m1": 0.30000000000000004,
+        "c": 0.1727708350408276,
+        "CurvatureDose": 1.5,
+        "ExactBoundaryDecimal": "0.1151805566938850763863366781563159891063623682406702266801216369670895496944511725016981342882132034",
+        "BoundaryPositionDecimal": "0.5384997699043845411146473453803746355927184718610106096797004845519597585948702583657482894985428554",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0575902783469425264046326302875753610735482915493688358198783630329104503055488274983018657117867966",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 41,
+    "Field": {
+      "ID": "A041",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.15,
+          0.15,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.07553819235261294,
+          0.07553819235261294,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.3,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.15107638470522589,
+        "CurvatureDose": 1.5,
+        "ExactBoundaryDecimal": "0.1007175898034839326486147950537245634574552065528942905385444885333420216070751449514799899909791326",
+        "BoundaryPositionDecimal": "0.7663322700846312088120530105486007544554927462383361275189626182121310383741395947016281350888130260",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0503587949017419530476077813172038730602602475486682094614555114666579783929248550485200100090208674",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 54,
+    "Field": {
+      "ID": "A054",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.15,
+          0.15,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.15000000000000002,
+          0.15000000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.10267445800730181,
+          0.10267445800730181,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.3,
+        "m0": 0.4,
+        "m1": 0.30000000000000004,
+        "c": 0.20534891601460362,
+        "CurvatureDose": 1.05,
+        "ExactBoundaryDecimal": "0.1955703962043843902608546084929126557798354356527208842845755693116645048147209123433471675462365142",
+        "BoundaryPositionDecimal": "0.6544075625690797423728649779386205613091789695801242976323369692164099989791481579445387282223133591",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0097785198102192260592897884299294780104191572427869282154244306883354951852790876566528324537634858",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 67,
+    "Field": {
+      "ID": "A067",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.175,
+          0.175,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.025270263865838152,
+          0.025270263865838152,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.35,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.050540527731676305,
+        "CurvatureDose": 1.0,
+        "ExactBoundaryDecimal": "0.0505405277316763030868429985910845078522382984228579261868804723496685434784346025649775894539120160",
+        "BoundaryPositionDecimal": "0.6557548953153307651272068576802009966424432475172907159245187954312465219304589327765843847527756967",
+        "StoredCurvatureMinusExactBoundaryDecimal": "1.5478462465854752719407857646874936363131195276503314565215653974350224105460879840E-18",
+        "IdealFamilyClass": "equality"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 80,
+    "Field": {
+      "ID": "A080",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.175,
+          0.175,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.15000000000000002,
+          0.15000000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.05309387330475274,
+          0.05309387330475274,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.35,
+        "m0": 0.4,
+        "m1": 0.30000000000000004,
+        "c": 0.10618774660950547,
+        "CurvatureDose": 0.95,
+        "ExactBoundaryDecimal": "0.1117765753784268229511349367772314545676265198693210350277109191026992680989690471821517785343330060",
+        "BoundaryPositionDecimal": "0.5316589745823610478244344149482386520693945558392692211341294740661609741853506261041000001240200109",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.0055888287689213495570266154050446894928966004357272850277109191026992680989690471821517785343330060",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 93,
+    "Field": {
+      "ID": "A093",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.25,
+          0.25,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.022334353739984908,
+          0.022334353739984908,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.5,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.044668707479969816,
+        "CurvatureDose": 0.5,
+        "ExactBoundaryDecimal": "0.08933741495993963395264123324092549458121369631398777583428379313046070956163739636177922980169321782",
+        "BoundaryPositionDecimal": "0.7537721437275393087616240333249371647931607063814429855362613807543068952439739359376293401094859454",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.04466870747996981812036429733349547907685349733937840083428379313046070956163739636177922980169321782",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 106,
+    "Field": {
+      "ID": "A106",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.25,
+          0.25,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.15000000000000002,
+          0.15000000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.5,
+        "m0": 0.4,
+        "m1": 0.30000000000000004,
+        "c": 0.0,
+        "CurvatureDose": 0.0,
+        "ExactBoundaryDecimal": "0.1931130633294308848071315045026565808338494825237821778649635032899281958479770221194263983650253338",
+        "BoundaryPositionDecimal": "0.6523609707580552324906762463496008454177182552894566240654858085383916938340630956090551149760947857",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.1931130633294308848071315045026565808338494825237821778649635032899281958479770221194263983650253338",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 120,
+    "Field": {
+      "ID": "A120",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.3,
+          0.3,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.6,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.0,
+        "CurvatureDose": 0.0,
+        "ExactBoundaryDecimal": "0.0443102165576753813352925899243987050066444239208548797108315478410724680410568092738601044791713735",
+        "BoundaryPositionDecimal": "0.6334224807764779489749447057206511972829178223776692988197246942921557377873942846727408991691725114",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.0443102165576753813352925899243987050066444239208548797108315478410724680410568092738601044791713735",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 133,
+    "Field": {
+      "ID": "A133",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.3,
+          0.3,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.30660715316893256,
+          0.30660715316893256,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.6,
+        "m0": 0.4,
+        "m1": 0.1,
+        "c": 0.6132143063378651,
+        "CurvatureDose": 3.0,
+        "ExactBoundaryDecimal": "0.2044047687792883839982837919043330580315191331085847828379567908105339051800432172975012084397748977",
+        "BoundaryPositionDecimal": "0.3974952697034844069825227777770503681817685783844910245386352174107135150728683585491372339320986538",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.4088095375585767275530824342903261899629037794890714671620432091894660948199567827024987915602251023",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 146,
+    "Field": {
+      "ID": "A146",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.375,
+          0.375,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0125,
+          0.0125,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0885974726864346,
+          0.0885974726864346,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.75,
+        "m0": 0.1,
+        "m1": 0.025,
+        "c": 0.1771949453728692,
+        "CurvatureDose": 1.5,
+        "ExactBoundaryDecimal": "0.1181299635819127981401275355279019768875759831728750717154276081993887337438863579404215084302318928",
+        "BoundaryPositionDecimal": "0.6229393370589410413918077956212366257648482662271642469296707815417928849636466783847330406510792679",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0590649817909564021883530522859266292709189661679452407845723918006112662561136420595784915697681072",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 159,
+    "Field": {
+      "ID": "A159",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.375,
+          0.375,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.17530068265007082,
+          0.17530068265007082,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.75,
+        "m0": 0.4,
+        "m1": 0.1,
+        "c": 0.35060136530014163,
+        "CurvatureDose": 1.05,
+        "ExactBoundaryDecimal": "0.3339060621906110717414970707658894950417317409927988039528231436603443886696059781300952747492396325",
+        "BoundaryPositionDecimal": "0.5355320747138238628129373523861392300749782856814217209249791333585460491244001561651839172048589595",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0166953031095305601784308606830208903285227756087636960471768563396556113303940218699047252507603675",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 172,
+    "Field": {
+      "ID": "A172",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.07500000000000001,
+          0.07500000000000001,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0125,
+          0.0125,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.032547133698615956,
+          0.032547133698615956,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.15000000000000002,
+        "m0": 0.1,
+        "m1": 0.025,
+        "c": 0.06509426739723191,
+        "CurvatureDose": 1.0,
+        "ExactBoundaryDecimal": "0.06509426739723190504510337124967481245743034472090504760629402563040868984873647878768735588020298982",
+        "BoundaryPositionDecimal": "0.4677809124888297940526569631264803720287360823316063190858551134948047016734977316781410492520493125",
+        "StoredCurvatureMinusExactBoundaryDecimal": "6.30890189138798160242391826520341135864370597436959131015126352121231264411979701018E-18",
+        "IdealFamilyClass": "equality"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 185,
+    "Field": {
+      "ID": "A185",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.025,
+          0.025,
+          0.0
+        ],
+        [
+          0.07500000000000001,
+          0.07500000000000001,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0842609197757546,
+          0.0842609197757546,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.05,
+        "p1": 0.15000000000000002,
+        "m0": 0.4,
+        "m1": 0.1,
+        "c": 0.1685218395515092,
+        "CurvatureDose": 0.95,
+        "ExactBoundaryDecimal": "0.1773914100542202369706673438534884359532383299310760509321727580186178179254479842633329081236285282",
+        "BoundaryPositionDecimal": "0.3517806791486471021122173333644357706644126430283170022206242821114578021975321392591501228160255091",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.0088695705027110309473842166019998136752632475336151134321727580186178179254479842633329081236285282",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 199,
+    "Field": {
+      "ID": "A199",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.175,
+          0.175,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0125,
+          0.0125,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.029316537098703518,
+          0.029316537098703518,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.35,
+        "m0": 0.1,
+        "m1": 0.025,
+        "c": 0.058633074197407035,
+        "CurvatureDose": 0.95,
+        "ExactBoundaryDecimal": "0.06171902547095477889020362580315333219954608024372561793836117511272611820335282886950767685794982475",
+        "BoundaryPositionDecimal": "0.4536700131455696762643609068335318945358516428371996785434162362647456312445975840320196834649170606",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.00308595127354774342413609941733949712255833686604007106336117511272611820335282886950767685794982475",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 212,
+    "Field": {
+      "ID": "A212",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.125,
+          0.125,
+          0.0
+        ],
+        [
+          0.175,
+          0.175,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.044616110508368334,
+          0.044616110508368334,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.25,
+        "p1": 0.35,
+        "m0": 0.4,
+        "m1": 0.1,
+        "c": 0.08923222101673667,
+        "CurvatureDose": 0.5,
+        "ExactBoundaryDecimal": "0.1784644420334733466968354105071720456321774767014514658818264263012399759971227419030522094868406484",
+        "BoundaryPositionDecimal": "0.3537203791594030481795860711218290605599190908488188785391445778818798215101481498381714517360954947",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.0892322210167366786346273283877034460743008897873889658818264263012399759971227419030522094868406484",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 225,
+    "Field": {
+      "ID": "A225",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.3,
+          0.3,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0125,
+          0.0125,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.6,
+        "m0": 0.1,
+        "m1": 0.025,
+        "c": 0.0,
+        "CurvatureDose": 0.0,
+        "ExactBoundaryDecimal": "0.05888425267313852081415000820585842688785990815698017843426771042023875288040714774602659959552053348",
+        "BoundaryPositionDecimal": "0.4409096326541218159223660756993203971271544202336998311292686576428536072934475142965912412135678016",
+        "StoredCurvatureMinusExactBoundaryDecimal": "-0.05888425267313852081415000820585842688785990815698017843426771042023875288040714774602659959552053348",
+        "IdealFamilyClass": "R_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 238,
+    "Field": {
+      "ID": "A238",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.3,
+          0.3,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.05,
+          0.05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.037500000000000006,
+          0.037500000000000006,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.05082769883280615,
+          0.05082769883280615,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.6,
+        "m0": 0.1,
+        "m1": 0.07500000000000001,
+        "c": 0.1016553976656123,
+        "CurvatureDose": 3.0,
+        "ExactBoundaryDecimal": "0.03388513255520409899304533955632940367280383680484408306861411941954480922044809779365463495510379318",
+        "BoundaryPositionDecimal": "0.5773330920014999797435547106714748865960150941705247765754765371980453443557127560824811820411734665",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.06777026511040819696127291645193473934711079027035122943138588058045519077955190220634536504489620682",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 251,
+    "Field": {
+      "ID": "A251",
+      "Family": "analytic_opposed_end_curvature",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.25,
+          0.25,
+          0.0
+        ],
+        [
+          0.3,
+          0.3,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.2,
+          0.2,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.15000000000000002,
+          0.15000000000000002,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0751380299622402,
+          0.0751380299622402,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": {
+        "p0": 0.5,
+        "p1": 0.6,
+        "m0": 0.4,
+        "m1": 0.30000000000000004,
+        "c": 0.1502760599244804,
+        "CurvatureDose": 1.5,
+        "ExactBoundaryDecimal": "0.1001840399496536067037734099262234379010622931439071523082160421743703775021515139239355990146314653",
+        "BoundaryPositionDecimal": "0.5031795127688939126808628717923993158308637289905066443120527505303412387556030859268204423460543098",
+        "StoredCurvatureMinusExactBoundaryDecimal": "0.0500920199748267918070642210391742553157383965533584726917839578256296224978484860760644009853685347",
+        "IdealFamilyClass": "J_controls"
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 264,
+    "Field": {
+      "ID": "G012",
+      "Family": "biaxial_independent_load_bases",
+      "Partition": "development",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.625,
+          0.015625,
+          0.0
+        ],
+        [
+          0.203125,
+          -0.046875,
+          0.046875
+        ]
+      ],
+      "M0": [
+        [
+          0.0,
+          -0.421875,
+          -0.296875
+        ],
+        [
+          -0.40625,
+          -0.390625,
+          -0.375
+        ]
+      ],
+      "M1": [
+        [
+          0.328125,
+          -0.21875,
+          0.34375
+        ],
+        [
+          0.390625,
+          0.21875,
+          0.1875
+        ]
+      ],
+      "C": [
+        [
+          0.0625,
+          -0.046875,
+          0.0
+        ],
+        [
+          -0.3125,
+          -0.015625,
+          -0.359375
+        ]
+      ],
+      "Analytic": null,
+      "Generation": {
+        "Seed": 20260925,
+        "Ordinal": 12,
+        "EndMomentScale": 0.5,
+        "CurvatureScale": 0.5,
+        "NoResponseRead": true
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 278,
+    "Field": {
+      "ID": "G026",
+      "Family": "biaxial_independent_load_bases",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 2.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.1875,
+          0.046875,
+          -0.03125
+        ],
+        [
+          0.546875,
+          -0.03125,
+          -0.03125
+        ]
+      ],
+      "M0": [
+        [
+          0.2265625,
+          0.0234375,
+          -0.0546875
+        ],
+        [
+          -0.0625,
+          0.0546875,
+          -0.015625
+        ]
+      ],
+      "M1": [
+        [
+          -0.015625,
+          0.1796875,
+          0.1484375
+        ],
+        [
+          -0.0703125,
+          -0.09375,
+          -0.0625
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0
+        ]
+      ],
+      "Analytic": null,
+      "Generation": {
+        "Seed": 20260925,
+        "Ordinal": 26,
+        "EndMomentScale": 0.25,
+        "CurvatureScale": 0.0,
+        "NoResponseRead": true
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 291,
+    "Field": {
+      "ID": "G039",
+      "Family": "biaxial_independent_load_bases",
+      "Partition": "held_out",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.5,
+          -0.046875,
+          0.03125
+        ],
+        [
+          0.421875,
+          -0.015625,
+          -0.015625
+        ]
+      ],
+      "M0": [
+        [
+          0.359375,
+          -0.125,
+          -0.390625
+        ],
+        [
+          0.3125,
+          -0.109375,
+          -0.078125
+        ]
+      ],
+      "M1": [
+        [
+          -0.390625,
+          0.265625,
+          0.390625
+        ],
+        [
+          0.3125,
+          0.1875,
+          0.09375
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      ],
+      "Analytic": null,
+      "Generation": {
+        "Seed": 20260925,
+        "Ordinal": 39,
+        "EndMomentScale": 0.5,
+        "CurvatureScale": 0.0,
+        "NoResponseRead": true
+      }
+    }
+  },
+  {
+    "Population": "constructed_304",
+    "Index": 304,
+    "Field": {
+      "ID": "D004",
+      "Family": "zero_load",
+      "Partition": "diagnostic",
+      "NE": 1.0,
+      "Ar": 1.0,
+      "Br": 1.0,
+      "L": 10.0,
+      "AlphaNumerator": 22.0,
+      "AlphaDenominator": 25.0,
+      "UnitConvention": "P and resistances in one common force unit; M and Br in one common moment unit; L in length units. Not a calibrated tower.",
+      "P": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M0": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "M1": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "C": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "Analytic": null
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1,
+    "Field": {
+      "ID": "CB_X3_E3_Eta032_Db16000_N02_E19_LC1",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 186397702.3384198,
+      "Ar": 43505616.27052179,
+      "Br": 25202666399.243263,
+      "L": 33483.497723307235,
+      "P": [
+        [
+          2941836.0619361973,
+          14548494.394325046,
+          846.6920946540763
+        ],
+        [
+          2288082.4972776356,
+          14548494.394325046,
+          846.6920946540763
+        ]
+      ],
+      "M0": [
+        [
+          363551724.86106575,
+          2358233961.746787,
+          -230684.6339760917
+        ],
+        [
+          -519170889.0674526,
+          3590700.4600288603,
+          698259734.5183761
+        ]
+      ],
+      "M1": [
+        [
+          -352129293.4173632,
+          -4474339026.40577,
+          1371899.9289680265
+        ],
+        [
+          260245767.06414938,
+          -4322520.420847477,
+          -1307485087.5670817
+        ]
+      ],
+      "C": [
+        [
+          -181748108.37383735,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X3_E3_Eta032_Db16000_N02",
+      "MemberClass": 1,
+      "ElementIndex": 19,
+      "OriginalElementID": 19,
+      "LoadCaseIndex": 1,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 19,
+        "OriginalElementID": 19,
+        "SeedSectionID": 311,
+        "Length_mm": 33483.497723307235,
+        "RadiusGyration_mm": 649.6165214955666,
+        "SeedLoverR": 51.54348237052303
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -11606658.357026713,
+            -11606658.3570267
+          ],
+          [
+            -12260411.921685275,
+            -12260411.921685262
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            17490330.48089909,
+            17490330.48089911
+          ],
+          [
+            16836576.916240532,
+            16836576.916240547
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          17490330.48089909,
+          17490330.48089911
+        ],
+        "NE": 186397702.3384198,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": false
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 68,
+    "Field": {
+      "ID": "CB_X3_E5_Eta056_Db24000_N04_E31_LC4",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 112661442.57007192,
+      "Ar": 15111629.577293549,
+      "Br": 4430887715.198966,
+      "L": 13495.048013043954,
+      "P": [
+        [
+          1920621.7521432142,
+          8189723.8137319265,
+          -0.17494705340513905
+        ],
+        [
+          1818762.8912527224,
+          8189723.8137319265,
+          -0.17494705340513905
+        ]
+      ],
+      "M0": [
+        [
+          50936039.738591,
+          183994487.5961657,
+          -25837.255673411044
+        ],
+        [
+          234161339.29231054,
+          11160.380291415624,
+          -25227362.06657415
+        ]
+      ],
+      "M1": [
+        [
+          -132616271.33727455,
+          -690625884.4295627,
+          50324.2434478107
+        ],
+        [
+          -60591813.277640074,
+          -21604.381449521206,
+          22197469.946876936
+        ]
+      ],
+      "C": [
+        [
+          -11077283.810243735,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X3_E5_Eta056_Db24000_N04",
+      "MemberClass": 1,
+      "ElementIndex": 31,
+      "OriginalElementID": 31,
+      "LoadCaseIndex": 4,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 31,
+        "OriginalElementID": 31,
+        "SeedSectionID": 146,
+        "Length_mm": 13495.048013043954,
+        "RadiusGyration_mm": 372.37296491555344,
+        "SeedLoverR": 36.24067610843971
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -6269102.061588717,
+            -6269102.061588711
+          ],
+          [
+            -6370960.922479209,
+            -6370960.922479203
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            10110345.56587514,
+            10110345.565875147
+          ],
+          [
+            10008486.704984646,
+            10008486.704984654
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          10110345.56587514,
+          10110345.565875147
+        ],
+        "NE": 112661442.57007192,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 134,
+    "Field": {
+      "ID": "CB_X3_E3_Eta078_Db32000_N06_E43_LC6",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 536110259.1864708,
+      "Ar": 22772635.715852782,
+      "Br": 6197592958.051731,
+      "L": 7401.049209420826,
+      "P": [
+        [
+          2569213.5157391047,
+          149986.1678673743,
+          -0.0028680040585301447
+        ],
+        [
+          2506069.7517248187,
+          149986.1678673743,
+          -0.0028680040585301447
+        ]
+      ],
+      "M0": [
+        [
+          116580770.2947344,
+          5360728.20024136,
+          61.90964302737506
+        ],
+        [
+          -3356140.605037895,
+          -192.3344609216039,
+          -1354946.8690674289
+        ]
+      ],
+      "M1": [
+        [
+          -67721823.0774825,
+          -3770662.202537554,
+          -95.70621931851895
+        ],
+        [
+          -611563.3073961864,
+          370.11163446416197,
+          -184418.78564192704
+        ]
+      ],
+      "C": [
+        [
+          -2510686.7653800277,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X3_E3_Eta078_Db32000_N06",
+      "MemberClass": 1,
+      "ElementIndex": 43,
+      "OriginalElementID": 43,
+      "LoadCaseIndex": 6,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 43,
+        "OriginalElementID": 43,
+        "SeedSectionID": 186,
+        "Length_mm": 7401.049209420826,
+        "RadiusGyration_mm": 423.66451940184936,
+        "SeedLoverR": 17.469126798415868
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            2419227.3478717296,
+            2419227.347871731
+          ],
+          [
+            2356083.5838574436,
+            2356083.583857445
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            2719199.6836064784,
+            2719199.68360648
+          ],
+          [
+            2656055.9195921924,
+            2656055.919592194
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          2719199.6836064784,
+          2719199.68360648
+        ],
+        "NE": 536110259.1864708,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 201,
+    "Field": {
+      "ID": "CB_X3_E5_Eta096_Db30000_N08_E316_LC9",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 179272749.48454213,
+      "Ar": 8297131.311854539,
+      "Br": 1508070018.2712336,
+      "L": 5040.76195132052,
+      "P": [
+        [
+          1295936.5255637793,
+          4307708.566115379,
+          -0.644031766273801
+        ],
+        [
+          1277267.3677983251,
+          4307708.566115379,
+          -0.644031766273801
+        ]
+      ],
+      "M0": [
+        [
+          48014365.30481537,
+          97878046.16212232,
+          56278.64407995962
+        ],
+        [
+          87637.29488051262,
+          -28872.8152331417,
+          -67189447.2693427
+        ]
+      ],
+      "M1": [
+        [
+          -31285660.71783066,
+          -120969139.38961688,
+          -117029.47366897429
+        ],
+        [
+          1734434.816505705,
+          53867.41913708173,
+          -19694569.469866905
+        ]
+      ],
+      "C": [
+        [
+          -86178.3700799468,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X3_E5_Eta096_Db30000_N08",
+      "MemberClass": 1,
+      "ElementIndex": 316,
+      "OriginalElementID": 316,
+      "LoadCaseIndex": 9,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 316,
+        "OriginalElementID": 316,
+        "SeedSectionID": 83,
+        "Length_mm": 5040.76195132052,
+        "RadiusGyration_mm": 232.371738815201,
+        "SeedLoverR": 21.692663561506944
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -3011772.04055165,
+            -3011772.040551646
+          ],
+          [
+            -3030441.198317104,
+            -3030441.1983171003
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            5603645.091679204,
+            5603645.091679209
+          ],
+          [
+            5584975.93391375,
+            5584975.933913755
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          5603645.091679204,
+          5603645.091679209
+        ],
+        "NE": 179272749.48454213,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 268,
+    "Field": {
+      "ID": "CB_X2_E3_Eta032_Db16000_N02_E13_LC12",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 125778518.43740728,
+      "Ar": 33949555.3158183,
+      "Br": 18707040916.604836,
+      "L": 33483.497723307235,
+      "P": [
+        [
+          3175223.4634736506,
+          15250050.833638333,
+          35721.14398200386
+        ],
+        [
+          2641716.683167615,
+          15250050.833638333,
+          35721.14398200386
+        ]
+      ],
+      "M0": [
+        [
+          -152515627.3759544,
+          -945747036.0066555,
+          -17961158.63375028
+        ],
+        [
+          -334192771.7810843,
+          -2809973.413358885,
+          1649380723.4794202
+        ]
+      ],
+      "M1": [
+        [
+          91570239.7056425,
+          -572793283.6945629,
+          7264237.7405768065
+        ],
+        [
+          51062383.2450551,
+          -9340362.33814337,
+          -1905915368.4159026
+        ]
+      ],
+      "C": [
+        [
+          -148318653.03232434,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X2_E3_Eta032_Db16000_N02",
+      "MemberClass": 1,
+      "ElementIndex": 13,
+      "OriginalElementID": 13,
+      "LoadCaseIndex": 12,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 13,
+        "OriginalElementID": 13,
+        "SeedSectionID": 283,
+        "Length_mm": 33483.497723307235,
+        "RadiusGyration_mm": 606.470320790721,
+        "SeedLoverR": 55.21044736311445
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -12074869.206037598,
+            -12074869.206037587
+          ],
+          [
+            -12608375.986343635,
+            -12608375.986343624
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            18425316.132984888,
+            18425316.132984903
+          ],
+          [
+            17891809.35267885,
+            17891809.352678865
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          18425316.132984888,
+          18425316.132984903
+        ],
+        "NE": 125778518.43740728,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": false
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 335,
+    "Field": {
+      "ID": "CB_X2_E5_Eta056_Db24000_N04_E21_LC15",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 74047042.25655897,
+      "Ar": 13028530.11168756,
+      "Br": 3384463882.916572,
+      "L": 13495.048013043954,
+      "P": [
+        [
+          1380253.7184383848,
+          2665539.14332868,
+          109.11869547372753
+        ],
+        [
+          1305927.6684213562,
+          2665539.14332868,
+          109.11869547372753
+        ]
+      ],
+      "M0": [
+        [
+          -40108995.27020947,
+          -116016929.71228603,
+          -53944.584332849176
+        ],
+        [
+          -19126851.185647015,
+          65077.61657471292,
+          25301583.279942475
+        ]
+      ],
+      "M1": [
+        [
+          -8764511.03310809,
+          -23586499.4280789,
+          33086.48611270624
+        ],
+        [
+          -6696212.177892712,
+          -36474.33085278472,
+          -28427757.186770607
+        ]
+      ],
+      "C": [
+        [
+          -8083054.761609391,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X2_E5_Eta056_Db24000_N04",
+      "MemberClass": 1,
+      "ElementIndex": 21,
+      "OriginalElementID": 21,
+      "LoadCaseIndex": 15,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 21,
+        "OriginalElementID": 21,
+        "SeedSectionID": 126,
+        "Length_mm": 13495.048013043954,
+        "RadiusGyration_mm": 337.7175224947619,
+        "SeedLoverR": 39.959573057845304
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -1285285.4271237827,
+            -1285285.4271237804
+          ],
+          [
+            -1359611.4771408113,
+            -1359611.477140809
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            4045792.86400055,
+            4045792.864000553
+          ],
+          [
+            3971466.813983521,
+            3971466.8139835238
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          4045792.86400055,
+          4045792.864000553
+        ],
+        "NE": 74047042.25655897,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 401,
+    "Field": {
+      "ID": "CB_X2_E3_Eta078_Db32000_N06_E9_LC1",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 1402071.8211429133,
+      "Ar": 772027.3502698593,
+      "Br": 225629943.03774568,
+      "L": 15856.321472255184,
+      "P": [
+        [
+          -39759.29134621012,
+          -176387.20443274037,
+          -134032.8137445738
+        ],
+        [
+          -33005.723579312944,
+          -176387.20443274037,
+          -134032.8137445738
+        ]
+      ],
+      "M0": [
+        [
+          23371768.155915223,
+          1265112.06714002,
+          171501.28304858794
+        ],
+        [
+          751898.7164510643,
+          571968.30562508,
+          -104743.76126459142
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -902429.1895791817,
+          50310.03247312031,
+          -523821.86688446876
+        ]
+      ],
+      "C": [
+        [
+          -24068585.841839846,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X2_E3_Eta078_Db32000_N06",
+      "MemberClass": 2,
+      "ElementIndex": 9,
+      "OriginalElementID": 9,
+      "LoadCaseIndex": 1,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 9,
+        "OriginalElementID": 9,
+        "SeedSectionID": 27,
+        "Length_mm": 15856.321472255184,
+        "RadiusGyration_mm": 129.43965775603704,
+        "SeedLoverR": 122.49971722067265
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -261293.12859886323,
+            -261293.12859886306
+          ],
+          [
+            -254539.56083196605,
+            -254539.56083196588
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            181774.54590644283,
+            181774.545906443
+          ],
+          [
+            188528.11367334,
+            188528.11367334018
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          188528.11367334,
+          188528.11367334018
+        ],
+        "NE": 1402071.8211429133,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 468,
+    "Field": {
+      "ID": "CB_X2_E5_Eta096_Db30000_N08_E1_LC4",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 1159589.3574588485,
+      "Ar": 581757.0613415752,
+      "Br": 97438937.04291558,
+      "L": 10248.218058912335,
+      "P": [
+        [
+          150814.50497730423,
+          189655.13387360037,
+          -180122.2867892857
+        ],
+        [
+          153823.14175345885,
+          189655.13387360037,
+          -180122.2867892857
+        ]
+      ],
+      "M0": [
+        [
+          6644722.069750637,
+          100634.82208579901,
+          952095.6346615823
+        ],
+        [
+          547594.1490174967,
+          -5495.154843048832,
+          677261.2117832308
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -214403.14829826387,
+          811309.8691938386,
+          250355.6181397628
+        ]
+      ],
+      "C": [
+        [
+          -6504943.774581431,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X2_E5_Eta096_Db30000_N08",
+      "MemberClass": 2,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 4,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 14,
+        "Length_mm": 10248.218058912335,
+        "RadiusGyration_mm": 86.29310517069136,
+        "SeedLoverR": 118.76056654400061
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -110744.49028536114,
+            -110744.49028536097
+          ],
+          [
+            -107735.85350920651,
+            -107735.85350920634
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            412373.5002399694,
+            412373.50023996964
+          ],
+          [
+            415382.13701612403,
+            415382.13701612427
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          415382.13701612403,
+          415382.13701612427
+        ],
+        "NE": 1159589.3574588485,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 535,
+    "Field": {
+      "ID": "CB_X1_E3_Eta032_Db16000_N02_E1_LC7",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 38318476.5600596,
+      "Ar": 16269425.911650607,
+      "Br": 8463329174.730718,
+      "L": 34138.70376734605,
+      "P": [
+        [
+          -2240226.030555821,
+          330938.94957429933,
+          952491.9254577709
+        ],
+        [
+          -1890604.6609578496,
+          330938.94957429933,
+          952491.9254577709
+        ]
+      ],
+      "M0": [
+        [
+          344061549.592011,
+          -187143836.8122313,
+          61672027.62867409
+        ],
+        [
+          -700610067.3217809,
+          -30507804.704311714,
+          62345493.7713144
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          522216094.3447084,
+          22082251.544252608,
+          14027018.92845965
+        ]
+      ],
+      "C": [
+        [
+          -291892859.70512605,
+          0,
+          0
+        ],
+        [
+          -113901075.17127366,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X1_E3_Eta032_Db16000_N02",
+      "MemberClass": 2,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 7,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 214,
+        "Length_mm": 34138.70376734605,
+        "RadiusGyration_mm": 421.5971121817605,
+        "SeedLoverR": 80.97470969542137
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -3248571.931726443,
+            -3248571.9317264417
+          ],
+          [
+            -2898950.5621284717,
+            -2898950.5621284703
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            -1231880.1293852,
+            -1231880.1293851992
+          ],
+          [
+            -882258.7597872287,
+            -882258.7597872278
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          0,
+          0
+        ],
+        "NE": 38318476.5600596,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": false
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 602,
+    "Field": {
+      "ID": "CB_X1_E5_Eta056_Db24000_N04_E1_LC10",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 6444954.721865514,
+      "Ar": 2800100.5682747955,
+      "Br": 651420019.855924,
+      "L": 15218.629073906162,
+      "P": [
+        [
+          739719.4763388089,
+          1317977.9380333654,
+          954641.8371220867
+        ],
+        [
+          768105.939513678,
+          1317977.9380333654,
+          954641.8371220867
+        ]
+      ],
+      "M0": [
+        [
+          25442161.9011544,
+          -11435918.33601173,
+          22446442.71867392
+        ],
+        [
+          11018706.189357985,
+          -1276993.053061982,
+          10879126.012635464
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -7851773.123198884,
+          11899590.85266826,
+          2231127.327063269
+        ]
+      ],
+      "C": [
+        [
+          -28422725.98788554,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X1_E5_Eta056_Db24000_N04",
+      "MemberClass": 2,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 10,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 41,
+        "Length_mm": 15218.629073906162,
+        "RadiusGyration_mm": 190.604957962798,
+        "SeedLoverR": 79.8438258719194
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -887673.1875031161,
+            -887673.1875031147
+          ],
+          [
+            -859286.724328247,
+            -859286.7243282456
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            2367112.140180732,
+            2367112.1401807345
+          ],
+          [
+            2395498.603355601,
+            2395498.6033556033
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          2395498.603355601,
+          2395498.6033556033
+        ],
+        "NE": 6444954.721865514,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 668,
+    "Field": {
+      "ID": "CB_X1_E3_Eta078_Db32000_N06_E32_LC12",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2236228.4123125602,
+      "Ar": 1149405.7697923835,
+      "Br": 292291715.2291599,
+      "L": 15213.117138081776,
+      "P": [
+        [
+          -37458.24494207961,
+          -176208.3914367952,
+          -161817.80307291917
+        ],
+        [
+          -30093.439569198443,
+          -176208.3914367952,
+          -161817.80307291917
+        ]
+      ],
+      "M0": [
+        [
+          24038637.090952277,
+          1601269.6846343558,
+          956674.3801353723
+        ],
+        [
+          756798.5969921786,
+          145708.20170431296,
+          -248527.93817136716
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1863266.288679502,
+          295003.42386026884,
+          -77982.28326393754
+        ]
+      ],
+      "C": [
+        [
+          -25182239.69230433,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X1_E3_Eta078_Db32000_N06",
+      "MemberClass": 2,
+      "ElementIndex": 32,
+      "OriginalElementID": 32,
+      "LoadCaseIndex": 12,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 32,
+        "OriginalElementID": 32,
+        "SeedSectionID": 30,
+        "Length_mm": 15213.117138081776,
+        "RadiusGyration_mm": 137.93114224133723,
+        "SeedLoverR": 110.29501308314755
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -276695.3628901291,
+            -276695.36289012886
+          ],
+          [
+            -269330.557517248,
+            -269330.55751724774
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            201778.87300596968,
+            201778.87300596986
+          ],
+          [
+            209143.67837885086,
+            209143.67837885104
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          209143.67837885086,
+          209143.67837885104
+        ],
+        "NE": 2236228.4123125602,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 735,
+    "Field": {
+      "ID": "CB_X1_E5_Eta096_Db30000_N08_E56_LC15",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 1171484.1379017706,
+      "Ar": 585926.1466815175,
+      "Br": 97438937.04291558,
+      "L": 10196.057166391969,
+      "P": [
+        [
+          -3324.5896157283446,
+          -41624.04600055224,
+          -104101.77275494434
+        ],
+        [
+          -885.585233599661,
+          -41624.04600055224,
+          -104101.77275494434
+        ]
+      ],
+      "M0": [
+        [
+          5205896.213660316,
+          166799.688700137,
+          208331.48023456676
+        ],
+        [
+          -895.0836786818091,
+          37592.55388857991,
+          -25538.013537522933
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -119551.85929909373,
+          72630.44143625065,
+          27370.46275464301
+        ]
+      ],
+      "C": [
+        [
+          -5246507.185714197,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_X1_E5_Eta096_Db30000_N08",
+      "MemberClass": 2,
+      "ElementIndex": 56,
+      "OriginalElementID": 56,
+      "LoadCaseIndex": 15,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 56,
+        "OriginalElementID": 56,
+        "SeedSectionID": 15,
+        "Length_mm": 10196.057166391969,
+        "RadiusGyration_mm": 95.12951697554234,
+        "SeedLoverR": 107.18079404327639
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -115439.44276274972,
+            -115439.44276274963
+          ],
+          [
+            -113000.43838062104,
+            -113000.43838062095
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            108790.26353129295,
+            108790.26353129304
+          ],
+          [
+            111229.26791342163,
+            111229.26791342172
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          111229.26791342163,
+          111229.26791342172
+        ],
+        "NE": 1171484.1379017706,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 802,
+    "Field": {
+      "ID": "CB_Lambda_E4_Eta044_Db20000_N03_E1_LC2",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 54676297.09527163,
+      "Ar": 20951716.33055727,
+      "Br": 11167252825.282944,
+      "L": 35095.394482748095,
+      "P": [
+        [
+          2722724.6097092056,
+          8796333.451380353,
+          40671.53131286308
+        ],
+        [
+          2302527.9330459093,
+          8796333.451380353,
+          40671.53131286308
+        ]
+      ],
+      "M0": [
+        [
+          111283301.1187959,
+          390586052.4394749,
+          23420010.14890558
+        ],
+        [
+          123653554.21270299,
+          -116374953.8528756,
+          243050422.46250162
+        ]
+      ],
+      "M1": [
+        [
+          36854097.360317826,
+          -670698012.9267563,
+          -69395123.61856109
+        ],
+        [
+          2588442.004820192,
+          254827108.2679079,
+          -416765036.3197602
+        ]
+      ],
+      "C": [
+        [
+          -126042462.63109489,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_Lambda_E4_Eta044_Db20000_N03",
+      "MemberClass": 1,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 2,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 208,
+        "Length_mm": 35095.394482748095,
+        "RadiusGyration_mm": 458.3198937423511,
+        "SeedLoverR": 76.57401514078136
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -6073702.867473359,
+            -6073702.86747335
+          ],
+          [
+            -6493899.5441366555,
+            -6493899.544136646
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            11519152.08689176,
+            11519152.08689177
+          ],
+          [
+            11098955.410228463,
+            11098955.410228474
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          11519152.08689176,
+          11519152.08689177
+        ],
+        "NE": 54676297.09527163,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 869,
+    "Field": {
+      "ID": "CB_Lambda_E6_Eta064_Db28000_N05_E25_LC5",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 10646541.804355271,
+      "Ar": 3964006.7523077396,
+      "Br": 824325748.3226681,
+      "L": 13619.232849311533,
+      "P": [
+        [
+          527820.3354083726,
+          3016401.8859534026,
+          -90.1636432592526
+        ],
+        [
+          492962.7952822723,
+          3016401.8859534026,
+          -90.1636432592526
+        ]
+      ],
+      "M0": [
+        [
+          8297004.561210377,
+          11282250.954586491,
+          582770.5433213054
+        ],
+        [
+          110386.10732681787,
+          -2948718.4427466514,
+          -26120191.110211954
+        ]
+      ],
+      "M1": [
+        [
+          -3219584.4619406336,
+          -48027202.6357542,
+          -263017.39081951755
+        ],
+        [
+          -2939282.268946224,
+          1442079.7083727054,
+          -12332062.683138402
+        ]
+      ],
+      "C": [
+        [
+          -3651791.965627519,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_Lambda_E6_Eta064_Db28000_N05",
+      "MemberClass": 1,
+      "ElementIndex": 25,
+      "OriginalElementID": 25,
+      "LoadCaseIndex": 5,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 25,
+        "OriginalElementID": 25,
+        "SeedSectionID": 43,
+        "Length_mm": 13619.232849311533,
+        "RadiusGyration_mm": 190.2590339510847,
+        "SeedLoverR": 71.58258173860494
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -2488581.551892578,
+            -2488581.5518925744
+          ],
+          [
+            -2523439.0920186783,
+            -2523439.092018675
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            3544222.22270932,
+            3544222.222709323
+          ],
+          [
+            3509364.6825832194,
+            3509364.6825832226
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          3544222.22270932,
+          3544222.222709323
+        ],
+        "NE": 10646541.804355271,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 935,
+    "Field": {
+      "ID": "CB_Lambda_E4_Eta088_Db34000_N07_E25_LC7",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 38804797.948578715,
+      "Ar": 7143026.181364256,
+      "Br": 1522483391.295556,
+      "L": 11072.29816006253,
+      "P": [
+        [
+          1126183.4778738385,
+          618176.5061157924,
+          1.1825109996631158
+        ],
+        [
+          1093718.539885019,
+          618176.5061157924,
+          1.1825109996631158
+        ]
+      ],
+      "M0": [
+        [
+          21790364.487846553,
+          5065073.992823524,
+          49908.178944186824
+        ],
+        [
+          -1164476.1570774056,
+          -27573.134821191565,
+          -8416153.796977114
+        ]
+      ],
+      "M1": [
+        [
+          -21715621.434588015,
+          -8507087.956875157,
+          -24601.777611397083
+        ],
+        [
+          39246855.99723342,
+          12632.822839265042,
+          4928489.520972913
+        ]
+      ],
+      "C": [
+        [
+          -1119202.3889601193,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_Lambda_E4_Eta088_Db34000_N07",
+      "MemberClass": 1,
+      "ElementIndex": 25,
+      "OriginalElementID": 25,
+      "LoadCaseIndex": 7,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 25,
+        "OriginalElementID": 25,
+        "SeedSectionID": 81,
+        "Length_mm": 11072.29816006253,
+        "RadiusGyration_mm": 250.73317490910532,
+        "SeedLoverR": 44.15968554650341
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            508006.9717569148,
+            508006.9717569154
+          ],
+          [
+            475542.03376809525,
+            475542.03376809583
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            1744359.9839907615,
+            1744359.9839907624
+          ],
+          [
+            1711895.046001942,
+            1711895.0460019428
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          1744359.9839907615,
+          1744359.9839907624
+        ],
+        "NE": 38804797.948578715,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1002,
+    "Field": {
+      "ID": "CB_Lambda_E6_Eta028_Db36000_N05_E1_LC10",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 20765578.30738732,
+      "Ar": 8391136.798152212,
+      "Br": 3313048641.1864963,
+      "L": 25885.50739653983,
+      "P": [
+        [
+          1844163.686240522,
+          5377916.693335956,
+          206.68715905554095
+        ],
+        [
+          1684725.0686168957,
+          5377916.693335956,
+          206.68715905554095
+        ]
+      ],
+      "M0": [
+        [
+          67899887.8836813,
+          130729189.2364764,
+          -17120.84695935752
+        ],
+        [
+          56309049.06126902,
+          -307850.0696878493,
+          119007578.83131625
+        ]
+      ],
+      "M1": [
+        [
+          41355160.84202857,
+          -80485081.55763294,
+          -11024.0325892113
+        ],
+        [
+          -11579155.727489792,
+          560080.5515561418,
+          -79996075.23615177
+        ]
+      ],
+      "C": [
+        [
+          -81635924.48816285,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_Lambda_E6_Eta028_Db36000_N05",
+      "MemberClass": 1,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 10,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 116,
+        "Length_mm": 25885.50739653983,
+        "RadiusGyration_mm": 320.3898016479301,
+        "SeedLoverR": 80.79379325870333
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -3533753.0110671953,
+            -3533753.0110671907
+          ],
+          [
+            -3693191.6286908216,
+            -3693191.628690817
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            7222080.383548235,
+            7222080.38354824
+          ],
+          [
+            7062641.765924608,
+            7062641.765924614
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          7222080.383548235,
+          7222080.38354824
+        ],
+        "NE": 20765578.30738732,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1069,
+    "Field": {
+      "ID": "CB_N_E4_Eta044_Db20000_N03_E1_LC13",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 51164439.90101734,
+      "Ar": 19160748.51714462,
+      "Br": 10266647465.303389,
+      "L": 35095.394482748095,
+      "P": [
+        [
+          2674011.8802500833,
+          14109464.598680621,
+          -309837.3318419973
+        ],
+        [
+          2211210.486347975,
+          14109464.598680621,
+          -309837.3318419973
+        ]
+      ],
+      "M0": [
+        [
+          100660563.31213814,
+          -161474622.60875267,
+          602377949.9704323
+        ],
+        [
+          -129844556.12406863,
+          -606686181.1166805,
+          -165756573.8182287
+        ]
+      ],
+      "M1": [
+        [
+          74967274.45068656,
+          -459396422.7605213,
+          -209277344.1824275
+        ],
+        [
+          75106396.43192428,
+          194133682.56751528,
+          -487459541.49384516
+        ]
+      ],
+      "C": [
+        [
+          -138822200.7364114,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_N_E4_Eta044_Db20000_N03",
+      "MemberClass": 1,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 13,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 203,
+        "Length_mm": 35095.394482748095,
+        "RadiusGyration_mm": 467.84853318141336,
+        "SeedLoverR": 75.01443735239728
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -11438854.250824243,
+            -11438854.250824232
+          ],
+          [
+            -11901655.64472635,
+            -11901655.64472634
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            16786878.011324394,
+            16786878.01132441
+          ],
+          [
+            16324076.61742229,
+            16324076.617422301
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          16786878.011324394,
+          16786878.01132441
+        ],
+        "NE": 51164439.90101734,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1136,
+    "Field": {
+      "ID": "CB_N_E6_Eta064_Db28000_N05_E1_LC16",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 29794676.36224962,
+      "Ar": 9214910.723762654,
+      "Br": 2832626438.5844955,
+      "L": 19462.94995426487,
+      "P": [
+        [
+          1717343.0352714898,
+          4348046.45193995,
+          105027.01897424401
+        ],
+        [
+          1608162.892348904,
+          4348046.45193995,
+          105027.01897424401
+        ]
+      ],
+      "M0": [
+        [
+          27156873.950018164,
+          -51926759.35297206,
+          99752124.01922932
+        ],
+        [
+          -72314876.08945325,
+          -85038780.36000708,
+          -54991859.448461674
+        ]
+      ],
+      "M1": [
+        [
+          890309.8243009523,
+          -29231033.389127415,
+          -25532106.71327138
+        ],
+        [
+          15116711.030882984,
+          16972789.755167343,
+          -30224747.460704282
+        ]
+      ],
+      "C": [
+        [
+          -16345905.059244426,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_N_E6_Eta064_Db28000_N05",
+      "MemberClass": 1,
+      "ElementIndex": 1,
+      "OriginalElementID": 1,
+      "LoadCaseIndex": 16,
+      "SeedSelection": {
+        "Class": 1,
+        "ElementIndex": 1,
+        "OriginalElementID": 1,
+        "SeedSectionID": 104,
+        "Length_mm": 19462.94995426487,
+        "RadiusGyration_mm": 294.22525384473715,
+        "SeedLoverR": 66.14982806518532
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -2631971.6949983514,
+            -2631971.6949983467
+          ],
+          [
+            -2741151.837920937,
+            -2741151.8379209326
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            6066657.765541326,
+            6066657.765541332
+          ],
+          [
+            5957477.62261874,
+            5957477.622618746
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          6066657.765541326,
+          6066657.765541332
+        ],
+        "NE": 29794676.36224962,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1202,
+    "Field": {
+      "ID": "CB_N_E4_Eta088_Db34000_N07_E65_LC2",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2910771.3582776194,
+      "Ar": 1607756.61124321,
+      "Br": 779511496.3433247,
+      "L": 25873.573379957783,
+      "P": [
+        [
+          81087.17986675676,
+          320825.9353456015,
+          -319425.99912920996
+        ],
+        [
+          58735.058906680424,
+          320825.9353456015,
+          -319425.99912920996
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12733.864220321093,
+          -1589167.659302144,
+          -2101831.379740275
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -102676.3202997155,
+          1904966.3370129853,
+          -879426.0989239668
+        ]
+      ],
+      "C": [
+        [
+          -139453814.27356705,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_N_E4_Eta088_Db34000_N07",
+      "MemberClass": 2,
+      "ElementIndex": 65,
+      "OriginalElementID": 65,
+      "LoadCaseIndex": 2,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 65,
+        "OriginalElementID": 65,
+        "SeedSectionID": 38,
+        "Length_mm": 25873.573379957783,
+        "RadiusGyration_mm": 163.75019083958344,
+        "SeedLoverR": 158.00637084633766
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -371640.3868994766,
+            -371640.38689947623
+          ],
+          [
+            -393992.5078595529,
+            -393992.50785955257
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            533814.7466329897,
+            533814.7466329902
+          ],
+          [
+            511462.62567291345,
+            511462.6256729138
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          533814.7466329897,
+          533814.7466329902
+        ],
+        "NE": 2910771.3582776194,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1269,
+    "Field": {
+      "ID": "CB_N_E6_Eta028_Db36000_N05_E65_LC5",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2583747.9181300118,
+      "Ar": 1477464.9332629382,
+      "Br": 914098981.9109706,
+      "L": 30351.846929845895,
+      "P": [
+        [
+          86803.50787664845,
+          628889.4857263276,
+          -14998.972108277321
+        ],
+        [
+          20390.228200545353,
+          628889.4857263276,
+          -14998.972108277321
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -739961.771973963,
+          9581019.022290448,
+          -1185137.854888675
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3914644.1467979453,
+          -37362.1510420986,
+          2985167.830127767
+        ]
+      ],
+      "C": [
+        [
+          -161198633.71741816,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_N_E6_Eta028_Db36000_N05",
+      "MemberClass": 2,
+      "ElementIndex": 65,
+      "OriginalElementID": 65,
+      "LoadCaseIndex": 5,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 65,
+        "OriginalElementID": 65,
+        "SeedSectionID": 48,
+        "Length_mm": 30351.846929845895,
+        "RadiusGyration_mm": 207.9326814139615,
+        "SeedLoverR": 145.96958363375362
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -542264.8146618737,
+            -542264.814661873
+          ],
+          [
+            -608678.0943379769,
+            -608678.0943379762
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            715871.8304151699,
+            715871.8304151706
+          ],
+          [
+            649458.5507390668,
+            649458.5507390675
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          715871.8304151699,
+          715871.8304151706
+        ],
+        "NE": 2583747.9181300118,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1336,
+    "Field": {
+      "ID": "CB_V_E4_Eta044_Db20000_N03_E25_LC8",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 5671746.13137859,
+      "Ar": 3048564.999900563,
+      "Br": 2143619639.026928,
+      "L": 37199.52704444186,
+      "P": [
+        [
+          -1729295.7741070196,
+          101366.84077417554,
+          -57029.15874401539
+        ],
+        [
+          -1891180.2355991586,
+          101366.84077417554,
+          -57029.15874401539
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          63751333.14119488,
+          -9531044.962255133,
+          -28866452.194173206
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -168989868.11244476,
+          22256987.27341029,
+          13589967.206019368
+        ]
+      ],
+      "C": [
+        [
+          -270107927.95045584,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_V_E4_Eta044_Db20000_N03",
+      "MemberClass": 2,
+      "ElementIndex": 25,
+      "OriginalElementID": 25,
+      "LoadCaseIndex": 8,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 25,
+        "OriginalElementID": 25,
+        "SeedSectionID": 88,
+        "Length_mm": 37199.52704444186,
+        "RadiusGyration_mm": 277.2435752186153,
+        "SeedLoverR": 134.1763357910417
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -1845603.8192096145,
+            -1845603.8192096138
+          ],
+          [
+            -2007488.2807017535,
+            -2007488.2807017528
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            -1612987.7290044255,
+            -1612987.7290044248
+          ],
+          [
+            -1774872.1904965644,
+            -1774872.1904965637
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          0,
+          0
+        ],
+        "NE": 5671746.13137859,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1403,
+    "Field": {
+      "ID": "CB_V_E6_Eta064_Db28000_N05_E64_LC11",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2138055.9904676727,
+      "Ar": 1199614.5444830086,
+      "Br": 545508227.1941025,
+      "L": 23623.50527076223,
+      "P": [
+        [
+          135681.65346821898,
+          -24463.546894339597,
+          211710.09817277626
+        ],
+        [
+          106461.89776150612,
+          -24463.546894339597,
+          211710.09817277626
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -4681189.341567917,
+          14941291.08567001,
+          301848.03352704074
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4104750.568227407,
+          -10897474.506725244,
+          -2098440.2694607847
+        ]
+      ],
+      "C": [
+        [
+          -59705364.18719745,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_V_E6_Eta064_Db28000_N05",
+      "MemberClass": 2,
+      "ElementIndex": 64,
+      "OriginalElementID": 64,
+      "LoadCaseIndex": 11,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 64,
+        "OriginalElementID": 64,
+        "SeedSectionID": 34,
+        "Length_mm": 23623.50527076223,
+        "RadiusGyration_mm": 164.4403387250221,
+        "SeedLoverR": 143.6600377615712
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -77437.1650227302,
+            -77437.16502273006
+          ],
+          [
+            -106656.92072944307,
+            -106656.92072944292
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            348800.471959168,
+            348800.4719591682
+          ],
+          [
+            319580.7162524551,
+            319580.7162524553
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          348800.471959168,
+          348800.4719591682
+        ],
+        "NE": 2138055.9904676727,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1469,
+    "Field": {
+      "ID": "CB_V_E4_Eta088_Db34000_N07_E57_LC13",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2705726.5644515925,
+      "Ar": 1515104.9917879493,
+      "Br": 779511496.3433247,
+      "L": 26836.044701358136,
+      "P": [
+        [
+          386.17004391746013,
+          465077.8995790473,
+          391558.17696181405
+        ],
+        [
+          -28066.427178530987,
+          465077.8995790473,
+          391558.17696181405
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1178753.5470620133,
+          2137614.392915859,
+          -5400563.042854195
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1640617.71011924,
+          697065.3491494744,
+          1543627.311480727
+        ]
+      ],
+      "C": [
+        [
+          -184117753.84649694,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_V_E4_Eta088_Db34000_N07",
+      "MemberClass": 2,
+      "ElementIndex": 57,
+      "OriginalElementID": 57,
+      "LoadCaseIndex": 13,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 57,
+        "OriginalElementID": 57,
+        "SeedSectionID": 34,
+        "Length_mm": 26836.044701358136,
+        "RadiusGyration_mm": 164.4403387250221,
+        "SeedLoverR": 163.1962382796687
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -607573.7452650756,
+            -607573.745265075
+          ],
+          [
+            -636026.342487524,
+            -636026.3424875234
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            608346.08535291,
+            608346.0853529106
+          ],
+          [
+            579893.4881304615,
+            579893.4881304621
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          608346.08535291,
+          608346.0853529106
+        ],
+        "NE": 2705726.5644515925,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  },
+  {
+    "Population": "tower_1536",
+    "Index": 1536,
+    "Field": {
+      "ID": "CB_V_E6_Eta028_Db36000_N05_E66_LC16",
+      "Family": "new_geometry_transfer",
+      "Partition": "test",
+      "NE": 2913393.1658891975,
+      "Ar": 1651548.193999462,
+      "Br": 991080299.459655,
+      "L": 30351.846929845895,
+      "P": [
+        [
+          -11200.455375122583,
+          414571.27276279946,
+          -76306.65862694127
+        ],
+        [
+          -80326.6958223083,
+          414571.27276279946,
+          -76306.65862694127
+        ]
+      ],
+      "M0": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -14744219.14645593,
+          -12857908.509816268,
+          19079290.27658242
+        ]
+      ],
+      "M1": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16864159.587910682,
+          12657467.427434197,
+          -19337139.492479306
+        ]
+      ],
+      "C": [
+        [
+          -167783545.22548264,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AlphaNumerator": 22,
+      "AlphaDenominator": 25,
+      "CaseName": "CB_V_E6_Eta028_Db36000_N05",
+      "MemberClass": 2,
+      "ElementIndex": 66,
+      "OriginalElementID": 66,
+      "LoadCaseIndex": 16,
+      "SeedSelection": {
+        "Class": 2,
+        "ElementIndex": 66,
+        "OriginalElementID": 66,
+        "SeedSectionID": 48,
+        "Length_mm": 30351.846929845895,
+        "RadiusGyration_mm": 207.9326814139615,
+        "SeedLoverR": 145.96958363375362
+      },
+      "PDomain": {
+        "Status": "eligible",
+        "RawEndpointMinimumIntervals": [
+          [
+            -432735.7995053345,
+            -432735.7995053342
+          ],
+          [
+            -501862.0399525202,
+            -501862.0399525199
+          ]
+        ],
+        "RawEndpointMaximumIntervals": [
+          [
+            410334.88875508896,
+            410334.8887550893
+          ],
+          [
+            341208.64830790326,
+            341208.6483079036
+          ]
+        ],
+        "PositivePartGlobalMaximumInterval": [
+          410334.88875508896,
+          410334.8887550893
+        ],
+        "NE": 2913393.1658891975,
+        "CompressionClippingUsed": true,
+        "Rule": "P=max(0,-N); global positive-part upper must be strictly below NE. Raw signed field remains the equilibrium variable."
+      },
+      "FinalA11Feasible": true
+    }
+  }
+]

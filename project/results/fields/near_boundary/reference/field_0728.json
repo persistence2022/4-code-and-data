@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 728,
+  "ID": "CB_Lambda_E4_Eta044_Db20000_N03_E37_LC16",
+  "CaseName": "CB_Lambda_E4_Eta044_Db20000_N03",
+  "Lower": 0.07687877208670366,
+  "Upper": 0.07687927780779921,
+  "Gap": 5.057210955561331e-07,
+  "Threshold": 0.07688696573557999,
+  "Seconds": 0.0295125,
+  "Leaves": 14,
+  "PointEvaluations": 120,
+  "Witness": [
+    null,
+    0.95703125,
+    1
+  ]
+}

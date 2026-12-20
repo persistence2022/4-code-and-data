@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 406,
+  "ID": "CB_X2_E5_Eta096_Db30000_N08_E236_LC16",
+  "CaseName": "CB_X2_E5_Eta096_Db30000_N08",
+  "Lower": 0.653953726238195,
+  "Upper": 0.6539546888668492,
+  "Gap": 9.626286541219997e-07,
+  "Threshold": 0.6540200843357359,
+  "Seconds": 0.2152937,
+  "Leaves": 76,
+  "PointEvaluations": 864,
+  "Witness": [
+    null,
+    0.007080078125,
+    1
+  ]
+}

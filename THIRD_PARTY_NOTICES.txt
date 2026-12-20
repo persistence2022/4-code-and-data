@@ -1,0 +1,7 @@
+Software and data sources
+
+MATLAB R2024b is proprietary software from MathWorks. Microsoft PowerPoint is proprietary software from Microsoft. The programs and system fonts are installed separately. The numerical entry uses MATLAB base functionality, Python 3.12 and NumPy 2.3.5.
+
+Python licensing information is available at https://docs.python.org/3/license.html
+NumPy licensing information is available at https://numpy.org/doc/stable/license.html
+The optional artwork dependencies are listed in figure_export/THIRD_PARTY_NOTICES.txt.

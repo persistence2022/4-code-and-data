@@ -1,0 +1,5 @@
+Method,Base,MedianPairedRatio,EarlyReject,Fallback
+BR-full-gap,BR-threshold,92.80522625227138,0,0
+direct-witness-cascade,BR-threshold,1.065256844107024,12,132
+norm-cascade,BR-threshold,1.468974024400182,12,132
+poly-cascade,BR-threshold,2.620335472128697,12,132

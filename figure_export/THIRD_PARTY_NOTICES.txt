@@ -1,0 +1,22 @@
+FIGURE EXPORT DEPENDENCIES
+
+These packages are installed separately; their source or binaries are not redistributed in this directory.
+
+PyMuPDF 1.26.7: Artifex; GNU Affero General Public License v3.0 or Artifex Commercial License.
+https://github.com/pymupdf/PyMuPDF
+
+pypdf 6.21.4: BSD 3-Clause License.
+https://github.com/py-pdf/pypdf
+
+Pillow 13.0.0: Historical Permission Notice and Disclaimer (HPND).
+https://github.com/python-pillow/Pillow
+
+NumPy 2.3.5: BSD 3-Clause License; bundled components retain their own notices.
+https://github.com/numpy/numpy
+
+MATLAB R2024b is proprietary MathWorks software and is not included.
+
+ReportLab 4.4.9 is distributed under the BSD license.
+https://pypi.org/project/reportlab/
+
+The Times New Roman files come from the local Windows installation and are not bundled. The PDF exporter tests the font embedding and subsetting permissions before embedding a subset in a figure.

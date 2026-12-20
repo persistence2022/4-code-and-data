@@ -1,0 +1,11 @@
+Scenario,Method,Fields,ActualTimingCalls,JointPass,JointViolation,JointUnknown,MedianSeconds,MedianSetupSeconds
+near,poly,144,432,115,29,0,0.17917075,0.14529865
+near,norm,144,432,115,29,0,0.0748421,6.09e-05
+near,hybrid,144,432,115,29,0,0.18277305,0.1443305
+near,poly_fast,144,432,115,29,0,0.10106845,0.06936705
+near,hybrid_fast,144,432,115,29,0,0.10243465,0.06889395
+nominal,poly,1344,4032,1338,6,0,0.145722,0.1452408
+nominal,norm,1344,4032,1338,6,0,0.0122697,5.96e-05
+nominal,hybrid,1344,4032,1338,6,0,0.0122217,4.57e-05
+nominal,poly_fast,1344,4032,1338,6,0,0.06969745,0.0692965
+nominal,hybrid_fast,1344,4032,1338,6,0,0.01229135,4.95e-05

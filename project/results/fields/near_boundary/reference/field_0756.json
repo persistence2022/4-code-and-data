@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 756,
+  "ID": "CB_Lambda_E5_Eta056_Db24000_N04_E61_LC16",
+  "CaseName": "CB_Lambda_E5_Eta056_Db24000_N04",
+  "Lower": 0.03973030613567793,
+  "Upper": 0.03973099985521541,
+  "Gap": 6.937195374812077e-07,
+  "Threshold": 0.03973497295520093,
+  "Seconds": 0.0184024,
+  "Leaves": 10,
+  "PointEvaluations": 72,
+  "Witness": [
+    null,
+    -0.75,
+    -1
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "TargetMATLAB": "R2024b",
+  "Threads": 1,
+  "PythonExecutable": "",
+  "DataRoot": "data/derived/response_tables",
+  "PublicationWidth_mm": 174,
+  "DefaultSolvePartition": "test",
+  "DefaultSolveArms": [
+    "a00",
+    "a01",
+    "a10",
+    "a11"
+  ],
+  "DefaultSmokeCaseIndex": 1,
+  "ScientificProtocol": "Prescribed candidate, repair and polishing budgets in cb_protocol and design_protocol.",
+  "MarkovWorkbook": "data/raw/workbooks/Markov\u77e9\u9635.xlsx",
+  "TubularWorkbook": "data/raw/workbooks/Tubular.xlsx"
+}

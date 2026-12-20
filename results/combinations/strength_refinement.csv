@@ -1,0 +1,3 @@
+CaseIndex,Mask,Metric,LowerBound,UpperBound,Gap,SampledCriticalAngle_deg,SampledCriticalStation,CriticalElementID,CriticalLoadCase,Converged,UpperProvesFeasible,LowerProvesViolation,Status
+3,1,Strength,0.992906308007674,0.992914286370415,7.97836274180064e-06,0,0,47,3,1,1,0,converged
+3,3,Strength,0.9976423981663,0.997644397175526,1.99900922603913e-06,0.234375,0,47,3,1,1,0,converged

@@ -1,0 +1,33 @@
+function info=match_search(root,output)
+d=fullfile(root,'vendor','computation');
+dir4=fullfile(d,'data','derived','response_tables','S4');
+C=readtable(fullfile(dir4,'common_constraints.csv'),TextType='string');
+I=readtable(fullfile(dir4,'design_identities.csv'),TextType='string');
+A=readtable(fullfile(dir4,'all_searches.csv'),TextType='string');
+fresh=readtable(fullfile(output,'fresh_summary.csv'),TextType='string');
+inputs=jsondecode(fileread(fullfile(d,'config','prepared_models.json')));
+t=table();
+for j=1:height(fresh)
+ r=fresh(j,:);where=fullfile(output,r.CaseName,r.Operation);
+ h=readtable(fullfile(where,'history.csv'),TextType='string');
+ x=readtable(fullfile(where,'common_nine.csv'),TextType='string');
+ y=C(C.CaseName==r.CaseName&C.Arm==r.Operation,:);
+ [match,order]=ismember(x.Constraint,y.Constraint);assert(all(match)&&height(x)==9&&numel(unique(order))==9);
+ y=y(order,:);assert(all(x.Status==y.Status));
+ a=A(A.CaseName==r.CaseName&A.Arm==r.Operation,:);
+ i=I(I.CaseName==r.CaseName&I.Arm==r.Operation,:);
+ rec=inputs(strcmp({inputs.CaseName},r.CaseName));
+ s=load(fullfile(d,rec.InputPath),'sections');
+ sel=str2double(split(string(h.SectionIDs(end)),','));
+ key=join(compose("%d:%g:%g",(1:numel(sel)).',s.sections.D_mm(sel),s.sections.T_mm(sel)),';');
+ assert(key==i.OrderedGroupKey&&height(h)==a.SearchCalls);
+ assert(h.FinalFeasible(end)==a.ActiveFinalAccepted&&all(ismissing(h.Error)|strlength(string(h.Error))==0));
+ diff=max(abs([x.Lower-y.Lower;x.Upper-y.Upper]));
+ delta=abs(a.Mass_kg-r.Mass_kg);
+ assert(diff<1e-8&&delta<1e-6);
+ row=table(r.CaseIndex,r.Operation,key,r.Mass_kg,a.CommonNineStatus,height(h),diff,delta,VariableNames={'CaseIndex','Arm','OrderedGroupKey','Mass_kg','CommonStatus','Evaluations','MaxBoundChange','MassChange'});
+ t=[t;row];
+end
+writetable(t,fullfile(output,'compared_returns.csv'));
+info=struct('Returns',height(t),'Evaluations',sum(t.Evaluations),'Designs',height(unique(t(:,["CaseIndex","OrderedGroupKey"]))),'Constraints',height(t)*9,'MaxMassChange',max(t.MassChange),'MaxBoundChange',max(t.MaxBoundChange));
+end

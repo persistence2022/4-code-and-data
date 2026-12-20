@@ -1,0 +1,4 @@
+Transition,Geometries,MassChangeMedian_percent,MassChangeMinimum_percent,MassChangeMaximum_percent,ChangedGroupsMedian,ChangedGroupsMinimum,ChangedGroupsMaximum,TotalChangedGroups,AreaIncreasedGroups,AreaDecreasedGroups,SamePhysicalDesigns,MassIncreasedDesigns,MassDecreasedDesigns,MassUnchangedDesigns
+gained_pass,10,0.39450052731469704,-0.7988547876199532,1.741363572017419,2.0,1,7,32,23,9,0,8,2,0
+retained_pass,32,0.0,-1.0021590572578531,1.2219850384192321,0.0,0,4,14,9,5,25,5,2,25
+remaining_nonpass,6,1.0495669860991284,0.0,6.84627237835056,1.0,0,2,7,6,1,1,5,0,1

@@ -1,0 +1,8 @@
+{
+  "SourceURL": "https://jncc.jinan.gov.cn/attach/0/c24799cca3194d3ba1d87c72caa1c3ef.pdf",
+  "PDFSHA256": "4128b95cdc32ef9bd721593b68e26fdf8d4ff1eaa6322413beae1cbe3e79322e",
+  "Rows": 501,
+  "Source": "GB 50017-2017, Annex D, PDF pages 264\u2013265 and 268",
+  "Extraction": "Table extraction with pdfplumber and transcription of column 9 for curve a.",
+  "CSV_SHA256": "5440bb4c16cd8acc81206de25eb9969dcd75d743014bba15c90631319ce988b5"
+}

@@ -1,0 +1,17 @@
+{
+  "FieldIndex": 869,
+  "ID": "CB_Lambda_E6_Eta028_Db36000_N05_E1_LC1",
+  "CaseName": "CB_Lambda_E6_Eta028_Db36000_N05",
+  "Lower": 0.6675207434336315,
+  "Upper": 0.6675216625604108,
+  "Gap": 9.191267792418856e-07,
+  "Threshold": 0.6675884147266669,
+  "Seconds": 0.0944258,
+  "Leaves": 35,
+  "PointEvaluations": 372,
+  "Witness": [
+    null,
+    -0.00274658203125,
+    1
+  ]
+}

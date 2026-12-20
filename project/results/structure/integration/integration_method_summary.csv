@@ -1,0 +1,4 @@
+Method,MedianRatio,MinimumRatio,MaximumRatio,EarlyRejectRepeats,FallbackRepeats,UnresolvedRepeats,DecisionsMatch
+direct-witness-cascade,1.06525684410702,0.031540929824309,1.68388428046717,12,132,0,1
+norm-cascade,1.46897402440018,0.152646077448587,5.47780581081994,12,132,0,1
+poly-cascade,2.6203354721287,1.24264778354526,13.9086132517238,12,132,0,1
