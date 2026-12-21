@@ -10,19 +10,21 @@ The MATLAB entry point run_study.m covers the field experiments, structural anal
 
 1. [Bounded rotations](angular/README.md) reproduce the sector tests, field classifications and onset brackets in Table S19.
 2. [Reassessment](reassessment/README.txt) evaluates 1,728 constraint intervals for 192 fixed returns.
-3. [Load phase](phase_validation/README.md) solves the frame at five force–moment angles for Table 4, the paired set in Table 6 and Section S9.2. The first analysis compares 48 pairs of search returns. The second compares the same phase requirements across all 152 nominally feasible section assignments and selects minimum masses.
+3. [Load phase](phase_validation/README.md) solves the frame at five force–moment angles for Table 4, the paired set in Tables 6 and S24 and Section S9.2. The first analysis compares 48 pairs of search returns. The second compares the same phase requirements across all 152 nominally feasible section assignments and selects minimum masses.
 4. [Search policies](comparison/README.txt) reproduce Tables 5 and S20. Each trial counts requests for structural decisions.
 5. [Fatigue sensitivity](fatigue/README.txt) reproduces Table S21 at the original controlling members.
 6. [Candidate sets](extended_choices/README.md) compare all four searches, add the sections from acceptable a01 designs and enumerate 374 assignments for Table S22.
 7. [Phase diagnostics](phase_diagnostics/README.md) reconstruct the critical force and moment contributions and compare the 24 phase orders in Section S9.2. The [additional phase analysis](phase_diagnostics/extension/README.md) covers 11 further designs.
-8. [Rotation and selection](extended_rotation/README.md) calculate the 11 additional all-member limits and combine the rotation and phase results for both sets in Table 6.
+8. [Rotation and selection](extended_rotation/README.md) calculate the 11 additional all-member limits and combine the rotation and phase results for the paired and expanded sets in Tables 6 and S24.
 9. [Analytical screening](screening_benchmark/README.txt) measures the time to bracket the all-member limit in 42 nominal minima with and without the bound in Eqs. (21) and (S30). See Table S23.
+10. [Selection across candidate sets](selection_comparison/README.md) reproduces all six requirements in Tables 6 and S24 and the section comparisons for case 34 in Section S9.7.
+11. [Endpoint moment factors](endpoint_sensitivity/README.md) reconstructs the 125 fixed designs, evaluates the uniform and direction-dependent factors in Eqs. (22) and (23) and supplies the results for Section S9.8 and Table S25.
 
 The 340 paired assignments use sections returned by a10 and a11. The expanded set adds 34 distinct assignments. Among these 374 assignments, 163 meet the nine nominal requirements. The paired Mask and the expanded Choice are separate identifiers. For the merged results always retain the source, case number and assignment index.
 
 ## Getting started
 
-The calculations use MATLAB R2024b (24.2.0.2712019) with its standard JVM and Python 3.12 with NumPy 2.3.5. The primary analyses used Python 3.12.14. The additional selection and timing calculations used Python 3.12.16. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
+The calculations use MATLAB R2024b (24.2.0.2712019) with its standard JVM and Python 3.12 with NumPy 2.3.5. The primary analyses used Python 3.12.14. The additional selection and timing calculations used Python 3.12.16. The endpoint sensitivity study used MATLAB R2024b. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
 
 In a terminal in Data and Code, using the Python installation selected for the study, run
 

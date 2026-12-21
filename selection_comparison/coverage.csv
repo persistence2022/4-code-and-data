@@ -1,0 +1,7 @@
+Requirement,A11_assignments,A11_geometries,A11_changes,Returns_assignments,Returns_geometries,Returns_changes,Paired_assignments,Paired_geometries,Paired_changes,Expanded_assignments,Expanded_geometries,Expanded_changes,NewCases,LighterCases,Saving_kg,Saving_pct
+Nominal,42,42,0,52,42,0,152,42,0,163,42,0,,10 24 34 54,14134.048021,0.104499
+Central,20,20,0,26,22,2,59,23,2,66,23,3,34,20 36,1657.784031,0.024089
+Five,11,11,0,14,13,0,13,13,0,15,13,0,,,0.0,0.0
+Rotation,29,29,0,33,29,2,104,29,1,111,29,2,,24 34 36 54,13574.191166,0.144164
+CentralRotation,17,17,0,21,18,2,54,19,2,61,19,3,34,20 36,1657.784031,0.029913
+Both,10,10,0,11,10,0,10,10,0,12,10,0,,,0.0,0.0
