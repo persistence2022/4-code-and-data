@@ -301,4 +301,3 @@ else
 end
 y=p+m./(1-k(f).*p);
 end
-
