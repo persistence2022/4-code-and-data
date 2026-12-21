@@ -1,0 +1,64 @@
+Phases,Pool,QualifiedDesigns,CoveredGeometries,Reference,CommonGeometries,Added,Lost,Lighter,Heavier,NetSavingOnCommonCases_kg
+Nominal,OriginalA11,42,42,OriginalDirect,42,,,,4 10 17 24 25 26 28 34 36 40 44 54 60,-43427.19011
+Nominal,OriginalA11,42,42,WeightedDirect,42,,,6 30,4 10 16 17 24 25 26 28 34 36 40 44 54 60,-39825.735554
+Nominal,OriginalA11,42,42,CombinedDirect,42,,,,4 10 16 17 24 25 26 28 34 36 40 44 54 60,-44544.179689
+Nominal,OriginalDirect,62,42,OriginalDirect,42,,,,,0
+Nominal,OriginalDirect,62,42,WeightedDirect,42,,,6 10 30,16 25,3601.454555
+Nominal,OriginalDirect,62,42,CombinedDirect,42,,,,16 25,-1116.989579
+Nominal,WeightedA11,42,42,OriginalDirect,42,,,16,6 10 24 30,-6938.91731
+Nominal,WeightedA11,42,42,WeightedDirect,42,,,,24 25,-3337.462754
+Nominal,WeightedA11,42,42,CombinedDirect,42,,,,6 10 24 25 30,-8055.906889
+Nominal,WeightedDirect,47,42,OriginalDirect,42,,,16 25,6 10 30,-3601.454555
+Nominal,WeightedDirect,47,42,WeightedDirect,42,,,,,0
+Nominal,WeightedDirect,47,42,CombinedDirect,42,,,,6 10 30,-4718.444134
+Nominal,OriginalExpanded,223,42,OriginalDirect,42,,,10,,778.049763
+Nominal,OriginalExpanded,223,42,WeightedDirect,42,,,6 10 30,16 25,4379.504319
+Nominal,OriginalExpanded,223,42,CombinedDirect,42,,,10,16 25,-338.939816
+Nominal,CombinedDirect,66,42,OriginalDirect,42,,,16 25,,1116.989579
+Nominal,CombinedDirect,66,42,WeightedDirect,42,,,6 10 30,,4718.444134
+Nominal,CombinedDirect,66,42,CombinedDirect,42,,,,,0
+Nominal,Union,226,42,OriginalDirect,42,,,10 16 25,,1895.039342
+Nominal,Union,226,42,WeightedDirect,42,,,6 10 30,,5496.493898
+Nominal,Union,226,42,CombinedDirect,42,,,10,,778.049763
+Three,OriginalA11,25,25,OriginalDirect,25,,17 24,,4 25 26 28 40,-9969.116502
+Three,OriginalA11,25,25,WeightedDirect,22,30 34 36,17 24,,4 25 26 28 40,-10174.786319
+Three,OriginalA11,25,25,CombinedDirect,25,,17 24,,4 25 26 28 40,-10174.786319
+Three,OriginalDirect,34,27,OriginalDirect,27,,,,,0
+Three,OriginalDirect,34,27,WeightedDirect,24,30 34 36,,,25,-205.669817
+Three,OriginalDirect,34,27,CombinedDirect,27,,,,25,-205.669817
+Three,WeightedA11,23,23,OriginalDirect,23,,24 30 34 36,,,0
+Three,WeightedA11,23,23,WeightedDirect,23,,24,,25,-205.669817
+Three,WeightedA11,23,23,CombinedDirect,23,,24 30 34 36,,25,-205.669817
+Three,WeightedDirect,26,24,OriginalDirect,24,,30 34 36,25,,205.669817
+Three,WeightedDirect,26,24,WeightedDirect,24,,,,,0
+Three,WeightedDirect,26,24,CombinedDirect,24,,30 34 36,,,0
+Three,OriginalExpanded,122,27,OriginalDirect,27,,,34 36,,8729.467781
+Three,OriginalExpanded,122,27,WeightedDirect,24,30 34 36,,,25,-205.669817
+Three,OriginalExpanded,122,27,CombinedDirect,27,,,34 36,25,8523.797964
+Three,CombinedDirect,35,27,OriginalDirect,27,,,25,,205.669817
+Three,CombinedDirect,35,27,WeightedDirect,24,30 34 36,,,,0
+Three,CombinedDirect,35,27,CombinedDirect,27,,,,,0
+Three,Union,123,27,OriginalDirect,27,,,25 34 36,,8935.137598
+Three,Union,123,27,WeightedDirect,24,30 34 36,,,,0
+Three,Union,123,27,CombinedDirect,27,,,34 36,,8729.467781
+Five,OriginalA11,12,12,OriginalDirect,12,,17,,25 28,-2888.804337
+Five,OriginalA11,12,12,WeightedDirect,11,26,17,,25 28,-3094.474154
+Five,OriginalA11,12,12,CombinedDirect,12,,17,,25 28,-3094.474154
+Five,OriginalDirect,16,13,OriginalDirect,13,,,,,0
+Five,OriginalDirect,16,13,WeightedDirect,12,26,,,25,-205.669817
+Five,OriginalDirect,16,13,CombinedDirect,13,,,,25,-205.669817
+Five,WeightedA11,12,12,OriginalDirect,12,,26,,,0
+Five,WeightedA11,12,12,WeightedDirect,12,,,,25,-205.669817
+Five,WeightedA11,12,12,CombinedDirect,12,,26,,25,-205.669817
+Five,WeightedDirect,13,12,OriginalDirect,12,,26,25,,205.669817
+Five,WeightedDirect,13,12,WeightedDirect,12,,,,,0
+Five,WeightedDirect,13,12,CombinedDirect,12,,26,,,0
+Five,OriginalExpanded,18,13,OriginalDirect,13,,,26,,230.474269
+Five,OriginalExpanded,18,13,WeightedDirect,12,26,,,25,-205.669817
+Five,OriginalExpanded,18,13,CombinedDirect,13,,,26,25,24.804452
+Five,CombinedDirect,17,13,OriginalDirect,13,,,25,,205.669817
+Five,CombinedDirect,17,13,WeightedDirect,12,26,,,,0
+Five,CombinedDirect,17,13,CombinedDirect,13,,,,,0
+Five,Union,19,13,OriginalDirect,13,,,25 26,,436.144086
+Five,Union,19,13,WeightedDirect,12,26,,,,0
+Five,Union,19,13,CombinedDirect,13,,,26,,230.474269

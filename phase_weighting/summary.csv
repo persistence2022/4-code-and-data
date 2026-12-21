@@ -1,0 +1,61 @@
+Rule,Phases,Pool,QualifiedDesigns,CoveredGeometries,Case34PassCount,Case34MinimumID,Case34Minimum_t,NewVsDirect,LighterVsDirect,NetSavingOnCommonCases_kg
+Unit,Nominal,a11,42,42,1,127,668.151325,,,0
+Unit,Nominal,Direct,52,42,1,127,668.151325,,,0
+Unit,Nominal,Paired,152,42,52,9,659.64005,,24 34 54,10369.0136
+Unit,Nominal,Expanded,163,42,52,9,659.64005,,10 24 34 54,14134.048
+Unit,Three,a11,20,20,0,,,,,0
+Unit,Three,Direct,26,22,0,,,,,0
+Unit,Three,Paired,59,23,16,3,660.655631,34,20,1439.5911
+Unit,Three,Expanded,66,23,16,3,660.655631,34,20 36,1657.784
+Unit,Five,a11,11,11,0,,,,,0
+Unit,Five,Direct,14,13,0,,,,,0
+Unit,Five,Paired,13,13,0,,,,,0
+Unit,Five,Expanded,15,13,0,,,,,0
+Weighted163,Nominal,a11,42,42,1,127,668.151325,,,0
+Weighted163,Nominal,Direct,52,42,1,127,668.151325,,,0
+Weighted163,Nominal,Paired,152,42,52,9,659.64005,,24 34 54,10369.0136
+Weighted163,Nominal,Expanded,163,42,52,9,659.64005,,10 24 34 54,14134.048
+Weighted163,Three,a11,25,25,1,127,668.151325,,,0
+Weighted163,Three,Direct,31,26,1,127,668.151325,,,0
+Weighted163,Three,Paired,104,26,52,9,659.64005,,34,8511.2749
+Weighted163,Three,Expanded,111,26,52,9,659.64005,,34 36,8729.4678
+Weighted163,Five,a11,12,12,0,,,,,0
+Weighted163,Five,Direct,15,13,0,,,,,0
+Weighted163,Five,Paired,14,13,0,,,,,0
+Weighted163,Five,Expanded,16,13,0,,,,,0
+Weighted223,Nominal,a11,42,42,1,127,668.151325,,,0
+Weighted223,Nominal,Direct,62,42,2,0,656.848708,,,0
+Weighted223,Nominal,Paired,211,42,88,0,656.848708,,,-2306.7092
+Weighted223,Nominal,Expanded,223,42,88,0,656.848708,,10,778.0498
+Weighted223,Three,a11,25,25,1,127,668.151325,,,0
+Weighted223,Three,Direct,34,27,1,127,668.151325,,,0
+Weighted223,Three,Paired,115,27,52,9,659.64005,,34,8511.2749
+Weighted223,Three,Expanded,122,27,52,9,659.64005,,34 36,8729.4678
+Weighted223,Five,a11,12,12,0,,,,,0
+Weighted223,Five,Direct,16,13,0,,,,,0
+Weighted223,Five,Paired,16,13,0,,,,26,230.4743
+Weighted223,Five,Expanded,18,13,0,,,,26,230.4743
+PassForAllAxesBound223,Nominal,a11,42,42,1,127,668.151325,,,0
+PassForAllAxesBound223,Nominal,Direct,61,42,2,0,656.848708,,,0
+PassForAllAxesBound223,Nominal,Paired,205,42,88,0,656.848708,,24,1206.3732
+PassForAllAxesBound223,Nominal,Expanded,217,42,88,0,656.848708,,10 24,4291.1321
+PassForAllAxesBound223,Three,a11,25,25,1,127,668.151325,,,0
+PassForAllAxesBound223,Three,Direct,33,26,1,127,668.151325,,,0
+PassForAllAxesBound223,Three,Paired,109,26,52,9,659.64005,,34,8511.2749
+PassForAllAxesBound223,Three,Expanded,116,26,52,9,659.64005,,34 36,8729.4678
+PassForAllAxesBound223,Five,a11,12,12,0,,,,,0
+PassForAllAxesBound223,Five,Direct,16,13,0,,,,,0
+PassForAllAxesBound223,Five,Paired,16,13,0,,,,26,230.4743
+PassForAllAxesBound223,Five,Expanded,18,13,0,,,,26,230.4743
+Spatial223,Nominal,a11,42,42,1,127,668.151325,,,0
+Spatial223,Nominal,Direct,62,42,2,0,656.848708,,,0
+Spatial223,Nominal,Paired,211,42,88,0,656.848708,,,-2306.7092
+Spatial223,Nominal,Expanded,223,42,88,0,656.848708,,10,778.0498
+Spatial223,Three,a11,25,25,1,127,668.151325,,,0
+Spatial223,Three,Direct,34,27,1,127,668.151325,,,0
+Spatial223,Three,Paired,115,27,52,9,659.64005,,34,8511.2749
+Spatial223,Three,Expanded,122,27,52,9,659.64005,,34 36,8729.4678
+Spatial223,Five,a11,12,12,0,,,,,0
+Spatial223,Five,Direct,16,13,0,,,,,0
+Spatial223,Five,Paired,16,13,0,,,,26,230.4743
+Spatial223,Five,Expanded,18,13,0,,,,26,230.4743

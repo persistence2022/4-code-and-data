@@ -1,0 +1,5 @@
+Arm,Geometries,UnitSearchUnitCheck,UnitSearchGradientCheck,GradientSearchUnitCheck,GradientSearchGradientCheck,SameSections,SameAsSpatial
+a00,48,1,1,1,1,48,4
+a01,48,19,19,6,8,13,10
+a10,48,32,42,32,42,48,48
+a11,48,42,42,31,42,28,43

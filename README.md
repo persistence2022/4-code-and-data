@@ -18,13 +18,19 @@ The MATLAB entry point run_study.m covers the field experiments, structural anal
 8. [Rotation and selection](extended_rotation/README.md) calculate the 11 additional all-member limits and combine the rotation and phase results for the paired and expanded sets in Tables 6 and S24.
 9. [Analytical screening](screening_benchmark/README.txt) measures the time to bracket the all-member limit in 42 nominal minima with and without the bound in Eqs. (21) and (S30). See Table S23.
 10. [Selection across candidate sets](selection_comparison/README.md) reproduces all six requirements in Tables 6 and S24 and the section comparisons for case 34 in Section S9.7.
-11. [Endpoint moment factors](endpoint_sensitivity/README.md) reconstructs the 125 fixed designs, evaluates the uniform and direction-dependent factors in Eqs. (22) and (23) and supplies the results for Section S9.8 and Table S25.
+11. [The endpoint sensitivity analysis](endpoint_sensitivity/README.md) reconstructs the 125 fixed designs, evaluates the uniform and direction-dependent factors in Eqs. (22) and (23) and supplies the results for Section S9.8 and Table S25.
+12. [The common candidate analysis](constraint_comparison/README.md) isolates the change in minimum mass due to each stability requirement for the four candidate sets in Table S26.
+13. [End-moment weighting across phases](phase_weighting/README.md) classifies the 1,115 design–phase pairs for Table 7 and Tables S27 and S28. It uses the original section inventory and the inclusion relation in Eq. (24).
+14. [Weighted catalogue search](weighted_search/README.md) applies the signed component factors throughout the a01 and a11 searches and crosses the two search rules with the two final checks in Table S29.
+15. [The phase analysis after weighted sizing](search_phases/README.md) evaluates the returns of those searches at five phases and compares direct and recombined sections for Table S30.
 
-The 340 paired assignments use sections returned by a10 and a11. The expanded set adds 34 distinct assignments. Among these 374 assignments, 163 meet the nine nominal requirements. The paired Mask and the expanded Choice are separate identifiers. For the merged results always retain the source, case number and assignment index.
+The baseline search uses unit endpoint factors. Its a00 and a10 searches omit the endpoint requirement and supply the same returns for both search rules. Unless a column explicitly indicates a different condition, the weighted calculations use the original local axes. A change in the axes in Table S28 rotates only the projections used by the endpoint factors. A change in applied phase requires equilibrium under the changed loads. A rotation of the quadratic moment in the switching analysis keeps all end actions fixed.
+
+The 340 paired assignments use sections returned by a10 and a11. The expanded set adds 34 distinct assignments. Among these 374 assignments, 163 meet the nine nominal requirements with unit factors. Applying end-moment weighting in the original axes admits 223. The paired Mask and the expanded Choice are separate identifiers. For the merged results always retain the source, case number and assignment index.
 
 ## Getting started
 
-The calculations use MATLAB R2024b (24.2.0.2712019) with its standard JVM and Python 3.12 with NumPy 2.3.5. The primary analyses used Python 3.12.14. The additional selection and timing calculations used Python 3.12.16. The endpoint sensitivity study used MATLAB R2024b. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
+The calculations use MATLAB R2024b (24.2.0.2712019) with its standard JVM and Python 3.12 with NumPy 2.3.5. The primary analyses used Python 3.12.14. The additional selection and timing calculations used Python 3.12.16. The weighted searches and the additional stability and phase calculations used MATLAB R2024b and Python 3.12.16. The measurements use Windows and one MATLAB computational thread. The optional graphics tools have separate dependencies in figure_export. MATLAB and Microsoft Office are installed separately.
 
 In a terminal in Data and Code, using the Python installation selected for the study, run
 

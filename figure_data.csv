@@ -2,6 +2,9 @@ Figure,DataFile,NativeFigure
 Fig01,plot_data/Fig01/tower_elements.csv,Figures/Main/Fig01.pptx
 Fig01,plot_data/Fig01/tower_nodes_m.csv,Figures/Main/Fig01.pptx
 Fig01,plot_data/Fig01/workflow_source.mat,Figures/Main/Fig01.pptx
+Fig01,weighted_search/totals.csv,Figures/Main/Fig01.pptx
+Fig01,constraint_comparison/constraint_effects.csv,Figures/Main/Fig01.pptx
+Fig01,phase_weighting/phase_counts.csv,Figures/Main/Fig01.pptx
 Fig02,plot_data/Fig03/analytic_equality_plateau.csv,Figures/Main/Fig02.fig
 Fig02,plot_data/Fig03/analytic_relative_direction.csv,Figures/Main/Fig02.fig
 Fig02,plot_data/Fig03/mechanism_same_norm_direction.csv,Figures/Main/Fig02.fig
@@ -106,7 +109,7 @@ Graphical_Abstract,plot_data/Graphical_Abstract/tower_nodes_m.csv,Figures/Graphi
 Fig01,angular/results/sectors.csv,Figures/Main/Fig01.pptx
 Fig01,phase_validation/phase_counts.csv,Figures/Main/Fig01.pptx
 Graphical_Abstract,angular/results/sectors.csv,Figures/Graphical_Abstract/Graphical_Abstract.pptx
-Graphical_Abstract,phase_validation/phase_counts.csv,Figures/Graphical_Abstract/Graphical_Abstract.pptx
+Graphical_Abstract,weighted_search/totals.csv,Figures/Graphical_Abstract/Graphical_Abstract.pptx
 Fig01,results/combinations/section_combinations.csv,Figures/Main/Fig01.pptx
 
 FigS08f,figure_export/insert_branch.m,Figures/Supplementary/FigS08f.pptx

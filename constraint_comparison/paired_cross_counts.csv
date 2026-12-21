@@ -1,0 +1,9 @@
+PairedSample,Omit34,PhaseSet,Assignments,Geometries,Both,RotationOnly,PhasesOnly,Neither
+Lightest,0,Central,42,42,17,11,4,10
+Lightest,0,Five,42,42,10,18,3,11
+Lightest,1,Central,41,41,17,10,4,10
+Lightest,1,Five,41,41,10,17,3,11
+All,0,Central,152,42,54,50,5,43
+All,0,Five,152,42,10,94,3,45
+All,1,Central,100,41,38,14,5,43
+All,1,Five,100,41,10,42,3,45
